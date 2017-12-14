@@ -13,8 +13,10 @@ drwxr-xr-x  30 jan  staff  1020 11 Dez 21:04 hyperloop
 drwxr-xr-x  31 jan  staff  1054 11 Dez 21:04 hyperloop-config
 ```
 then you
-`cd hyperloop`
-`rake -T`
+```
+cd hyperloop
+rake -T
+```
 und this is available for assistance:
 ```
 rake hyperloop:gems:build                      # build all hyperloop gems
@@ -27,6 +29,4 @@ rake hyperloop:git:show_branch                 # show current branch in local hy
 rake hyperloop:git:status                      # show git status for local hyperloop repos
 rake hyperloop:version:set[version,hrversion]  # set gems version to, requires gem version and hyper-router gem v...
 rake hyperloop:version:show                    # show current gem versions
-
-
 ```
