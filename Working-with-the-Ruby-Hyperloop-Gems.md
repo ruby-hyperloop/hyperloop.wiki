@@ -16,6 +16,7 @@ then you
 ```
 cd hyperloop
 rake -T
+git checkout 1_0_0
 ```
 und this is available for assistance:
 ```
