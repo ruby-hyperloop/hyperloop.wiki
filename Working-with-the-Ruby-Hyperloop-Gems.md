@@ -1,5 +1,5 @@
 Anyobody who wants to work with the hyperloop gems, fixing, improving, currently there is this way:
-create a directoy, in that directy clone the repos so that you have sth like this:
+create a directoy, in that directory clone the repos so that you have sth like this:
 ```
 drwxr-xr-x  29 jan  staff   986 11 Dez 21:04 hyper-component
 drwxr-xr-x  47 jan  staff  1598 11 Dez 21:04 hyper-mesh
