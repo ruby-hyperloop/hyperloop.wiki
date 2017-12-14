@@ -38,3 +38,7 @@ For the following repos, based on the 1_0_0 branch, you can turn on travis:
 - hyper-react
 - hyper-spec
 - hyper-store
+
+You can set a HYPER_DEV_GEM_SOURCE environment variable, which should be a bundler source. The gems then can pull custom versions of the other gems from that source.
+
+The version number of the gems is expected to by in sync, they all have the same version number, except hyper-router.
