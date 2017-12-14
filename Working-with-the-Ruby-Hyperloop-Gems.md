@@ -26,5 +26,7 @@ rake hyperloop:git:push[remote,branch]         # push all local hyperloop repos,
 rake hyperloop:git:show_branch                 # show current branch in local hyperloop repos
 rake hyperloop:git:status                      # show git status for local hyperloop repos
 rake hyperloop:version:set[version,hrversion]  # set gems version to, requires gem version and hyper-router gem v...
-rake hyperloop:version:show  
+rake hyperloop:version:show                    # show current gem versions
+
+
 ```
