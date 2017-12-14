@@ -15,8 +15,8 @@ drwxr-xr-x  31 jan  staff  1054 11 Dez 21:04 hyperloop-config
 then you
 ```
 cd hyperloop
-rake -T
 git checkout 1_0_0
+rake -T
 ```
 und this is available for assistance:
 ```
