@@ -31,3 +31,10 @@ rake hyperloop:git:status                      # show git status for local hyper
 rake hyperloop:version:set[version,hrversion]  # set gems version to, requires gem version and hyper-router gem v...
 rake hyperloop:version:show                    # show current gem versions
 ```
+
+For the following repos, based on the 1_0_0 branch, you can turn on travis:
+- hyper-mesh
+- hyper-operation
+- hyper-react
+- hyper-spec
+- hyper-store
