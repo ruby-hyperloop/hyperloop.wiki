@@ -1,3 +1,5 @@
+written by @mareczek
+
 # Is this user active or not?
 
 Hi! So, Hyperloop is very connected - the backend data models connect to the UI automagically. The data arrives by just writing `User.find(123).name`, and it gets updated automagically as well.
